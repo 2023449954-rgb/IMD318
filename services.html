@@ -1,0 +1,116 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | Nazifi Nasri Studio</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">NAZIFI NASRI STUDIO</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+  
+<div id="cart-popup" class="cart-popup">
+  <div class="cart-box">
+    <h3>Your Cart</h3>
+
+    <ul id="cart-items">
+    </ul>
+
+    <p><strong>Total Items:</strong> <span id="total-items">0</span></p>
+
+    <button onclick="closeCart()">Close</button>
+  </div>
+</div>
+
+  
+  <div class="cart" onclick="openCart()">
+  🛒 <span id="cart-count">0</span>
+</div>
+
+</header>
+
+<section>
+  <h2 class="section-title">New Design Coming</h2>
+  <p class="section-subtitle">
+</p>
+   Our new product brand is coming soon, offering fresh designs and modern styles. 
+   This upcoming brand aims to bring new fashion ideas that suit current trends and customer preferences.</p>
+
+  <div class="new-products">
+
+    <div class="new-card">
+      <img src="koko.jpg" alt="Design 1">
+      <span class="badge">NEW</span>
+      <div class="new-overlay">
+        <h3>NEW RELEASE</h3>
+        <p>RM 159</p>
+  <button onclick="addToCart('Koko handbag', 159)">Add to Cart</button>
+
+  </div>
+    
+    </div>
+
+    <div class="new-card">
+      <img src="kasut.jpg" alt="Design 2">
+      <span class="badge">NEW</span>
+      <div class="new-overlay">
+        <h3>NEW RELEASE</h3>
+        <p>RM 189</p>
+  <button onclick="addToCart('Women shoes', 189)">Add to Cart</button>
+
+    </div>
+
+    </div>
+
+    <div class="new-card">
+      <img src="selipar.jpg" alt="Design 3">
+      <span class="badge">NEW</span>
+      <div class="new-overlay">
+        <h3>NEW RELEASE</h3>
+        <p>RM 129</p>
+  <button onclick="addToCart('Man shoes', 129)">Add to Cart</button>
+
+    </div>
+ 
+    </div>
+
+    <div class="new-card">
+      <img src="banyak.jpg" alt="Design 4">
+      <span class="badge">NEW</span>
+      <div class="new-overlay">
+        <h3>NEW RELEASE</h3>
+        <p>RM 175</p>
+  <button onclick="addToCart('Red bag', 175)">Add to Cart</button>
+
+  </div>
+
+    </div>
+
+    <div class="new-card">
+      <img src="BULAT.jpg" alt="Design 5">
+      <span class="badge">NEW</span>
+      <div class="new-overlay">
+        <h3>NEW RELEASE</h3>
+        <p>RM 199</p>
+   <button onclick="addToCart('Black bag', 199)">Add to Cart</button>
+  </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2025 Nazifi Nasri Studio
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+

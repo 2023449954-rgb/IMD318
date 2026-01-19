@@ -1,0 +1,84 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ | Nazifi Nasri Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">NAZIFI NASRI STUDIO</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="faq.html" class="active">FAQ</a>
+  </nav>
+</header>
+
+<section class="faq-section">
+
+  <h2 class="section-title">Frequently Asked Questions</h2>
+  <p class="section-subtitle">
+    Need help? Find answers below or contact us
+  </p>
+
+  <div class="faq-item" onclick="toggleFAQ(this)">
+    <h3>How do I place an order?</h3>
+    <p class="answer">
+      Simply select a design, click "Add to Cart" and proceed with checkout.
+    </p>
+  </div>
+
+  <div class="faq-item" onclick="toggleFAQ(this)">
+    <h3>Do you offer custom designs?</h3>
+    <p class="answer">
+      Yes, we provide custom branding, fashion and creative solutions.
+    </p>
+  </div>
+
+  <div class="faq-item" onclick="toggleFAQ(this)">
+    <h3>How long does production take?</h3>
+    <p class="answer">
+      Production time depends on design complexity and quantity ordered.
+    </p>
+  </div>
+
+  <div class="faq-item" onclick="toggleFAQ(this)">
+    <h3>Can I request revisions?</h3>
+    <p class="answer">
+      Revisions are available depending on the selected package.
+    </p>
+  </div>
+
+  <div class="faq-form">
+    <h3>Still have questions?</h3>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message"></textarea>
+    <button>Send Message</button>
+  </div>
+
+  <div class="faq-rating">
+  <h3>Rate Our Service</h3>
+
+  <div class="stars">
+    <span onclick="rate(1)">★</span>
+    <span onclick="rate(2)">★</span>
+    <span onclick="rate(3)">★</span>
+    <span onclick="rate(4)">★</span>
+    <span onclick="rate(5)">★</span>
+  </div>
+
+  <p id="rating-text"></p>
+</div>
+</section>
+
+<footer>
+  © 2026 Nazifi Nasri Studio
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
